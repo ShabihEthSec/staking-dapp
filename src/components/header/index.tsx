@@ -10,8 +10,7 @@ const Header = () => {
                 <div className="flex flex-col justify-center">
                     <div className="flex gap-2">
                         <Link
-                            href="https://store.3engine.io/game/dungeon-arena"
-                            target="_blank"
+                            href="/stake"
                             className="p-2 pb-1 rounded-lg bg-white uppercase text-2xl"
                         >
                             Stake
