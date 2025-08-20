@@ -6,7 +6,11 @@ const Header = () => {
     return (
         <div className="px-6">
             <div className="py-3 flex justify-between">
-                <Image alt="" width="176" height="64" src="/images/mark.png" className="" sizes="100vw" decoding="async" loading="lazy" />
+                <Link
+                    href={'/'}
+                >
+                    <Image alt="" width="176" height="64" src="/images/mark.png" className="" sizes="100vw" decoding="async" loading="lazy" />
+                </Link>
                 <div className="flex flex-col justify-center">
                     <div className="flex gap-2">
                         <Link
