@@ -41,7 +41,7 @@ const Hero = () => {
                             muted
                             className="absolute top-0 left-0 w-full h-full object-cover rounded-2xl"
                         >
-                            <source src="/videos/Hero.mp4" type="video/mp4" />
+                            <source src="/videos/hero.mp4" type="video/mp4" />
                         </video>
 
                         <motion.div
