@@ -23,9 +23,13 @@ export default function RootLayout({
         <link rel="apple-touch-icon" href="./favicon.ico" sizes="any" />
       </head>
       <body
-        className={``}
+        className={`bg-black`}
       >
-        {children}
+        <div className="max-w-7xl mx-auto">
+          <Header />
+          {children}
+          <Footer />
+        </div>
       </body>
     </html>
   );
