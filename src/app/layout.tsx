@@ -25,7 +25,7 @@ export default function RootLayout({
       <body
         className={`bg-black`}
       >
-        <div className="max-w-7xl mx-auto">
+        <div className="mx-auto max-w-7xl">
           <Header />
           {children}
           <Footer />
