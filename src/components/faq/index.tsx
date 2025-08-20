@@ -33,7 +33,7 @@ const Faq = () => {
     };
 
     return (
-        <div className='mt-[100px]'>
+        <div className='py-[100px]'>
             <h2 className="text-[64px] font-bold mb-6 leading-[5px]">FAQs</h2>
             <div className="max-w-4xl mx-auto my-8 p-6 rounded-2xl" style={{ background: '#35353540' }}>
                 <div className="space-y-4">
