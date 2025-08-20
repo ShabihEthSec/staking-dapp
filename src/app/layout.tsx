@@ -1,6 +1,7 @@
 import "./globals.css";
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import "@solana/wallet-adapter-react-ui/styles.css";
+import { SolanaProvider } from "@/providers/SolanaProvider";
 import Header from "@/components/header";
 import Footer from "@/components/footer";
 
@@ -25,11 +26,13 @@ export default function RootLayout({
       <body
         className={`bg-black`}
       >
-        <div className="mx-auto max-w-7xl">
-          <Header />
-          {children}
-          <Footer />
-        </div>
+        <SolanaProvider>
+          <div className="mx-auto max-w-7xl">
+            <Header />
+            {children}
+            <Footer />    
+          </div>
+        </SolanaProvider>
       </body>
     </html>
   );
