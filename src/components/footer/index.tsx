@@ -1,6 +1,7 @@
 'use client'
 import Image from "next/image";
 import Link from 'next/link';
+import { WalletMultiButton } from "@solana/wallet-adapter-react-ui";
 
 const Footer = () => {
     return (
@@ -22,8 +23,16 @@ const Footer = () => {
                     <Link href="https://t.me/DungeonArenaOfficial" target="_blank" className="text-white text-xl">Telegram</Link>
                     <Link href="https://twitter.com/Dungeon_Arena" target="_blank" className="text-white text-xl">Twitter</Link>
                 </div>
+
+            <div className="grow flex flex-col gap-4 items-start">
+                <div className="text-[#fcbd5c] text-3xl">Wallet</div>
+                <WalletMultiButton />
             </div>
         </div>
+        </div>
+
+        
+        
     )
 }
 
