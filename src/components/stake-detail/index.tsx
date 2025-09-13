@@ -4,7 +4,7 @@ import toast, { Toaster } from "react-hot-toast";
 import { useWallet } from "@solana/wallet-adapter-react";
 import { WalletName } from "@solana/wallet-adapter-base";
 import { WalletNotConnectedError } from "@solana/wallet-adapter-base";
-import { WalletMultiButton } from "@solana/wallet-adapter-react-ui";
+
 
 
 const StakeDetail = () => {
